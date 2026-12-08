@@ -1,4 +1,200 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>First Berry Infosystems</title>
-<style>body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:640px;margin:80px auto;padding:0 20px;color:#1b1f24;line-height:1.6}a{color:#d9480f}</style></head>
-<body><h1>First Berry Infosystems</h1><p>Simple websites for small businesses. Draft sites we've built live here for owners to review.</p><p>Sample: <a href="samples/auto-repair/">auto repair shop</a></p><p>Questions: firstberryuser@gmail.com</p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Berry Infosystems</title>
+<meta name="claude:search" content="Business website for First Berry Infosystems, a small paperwork service for US and Canadian small businesses. Lists upcoming filing deadlines, services with flat prices, a three-step pay-after-you-see-it process and a contact email. Clean white page with deep berry-red bands and a drawn stack of forms stamped with a berry seal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, confident, small-business friendly. IDEA: a desk of forms that get stamped "done".
+   PICTURE: stacked paperwork with a berry wax seal. COLOUR: white, ink, berry red #a3123a, leaf #2f7a3e for the seal leaf only.
+   TYPE: Manrope 800 titles / Manrope 500 body. LAYOUT: hero with picture, deadline strip, price list, how it works, about, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#16121a,#f3eef0);--mute:light-dark(#5b5560,#b9b0b6);--berry:#a3123a;--berry2:light-dark(#fbe9ee,#2a1219);--line:light-dark(#e6e0e3,#2e272b);--card:light-dark(#ffffff,#1c1619)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px)}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1160px;margin:0 auto}
+a{color:inherit}.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--berry);color:#fff;text-decoration:none;font-weight:800}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;text-decoration:none}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
+</style>
+<nav>
+  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="17" r="11" fill="#a3123a"/><path d="M15 6c2-4 6-4 8-3-2 3-5 4-8 3z" fill="#2f7a3e"/><circle cx="11" cy="14" r="2.2" fill="#fff" opacity=".35"/></svg>First Berry Infosystems</a>
+  <div class="links"><a href="#deadlines">Deadlines</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+</nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px)}.hero h1 span{display:block}
+.lede{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:34em;margin:18px 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}.note{margin-top:18px;font-size:14px;color:var(--mute)}
+.pic{background:var(--berry2);border-radius:28px;aspect-ratio:5/4;display:grid;place-items:center;overflow:hidden}
+.pic svg{width:92%;height:auto}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.pic{order:-1;aspect-ratio:16/10}}
+</style>
+<header class="band" id="top"><div class="wrap hero">
+  <div>
+    <h1><span>Your business paperwork,</span><span>done before the deadline.</span></h1>
+    <p class="lede">Filings, forms and reports for small businesses in the US and Canada. You answer a few questions, we prepare everything, and you only pay after you've seen it.</p>
+    <div class="ctas"><a class="btn" href="#services">See services and prices</a><a class="btn ghost" href="#contact">Email us</a></div>
+    <p class="note">Flat prices · Pay after you see it · Run from LaSalle, Ontario</p>
+  </div>
+  <div class="pic" aria-hidden="true">
+    <svg viewBox="0 0 400 320">
+      <defs><linearGradient id="pg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f1ecee"/></linearGradient></defs>
+      <ellipse cx="200" cy="292" rx="150" ry="14" fill="#000" opacity=".08"/>
+      <g transform="rotate(-8 200 170)"><rect x="92" y="60" width="200" height="228" rx="10" fill="url(#pg)" stroke="#d9cfd4"/></g>
+      <g transform="rotate(5 200 170)"><rect x="104" y="52" width="200" height="232" rx="10" fill="url(#pg)" stroke="#d9cfd4"/></g>
+      <g>
+        <rect x="98" y="44" width="204" height="240" rx="10" fill="#fff" stroke="#cfc4ca"/>
+        <rect x="120" y="66" width="110" height="12" rx="6" fill="#16121a" opacity=".85"/>
+        <g fill="#cfc4ca"><rect x="120" y="96" width="160" height="7" rx="3.5"/><rect x="120" y="112" width="140" height="7" rx="3.5"/><rect x="120" y="128" width="150" height="7" rx="3.5"/></g>
+        <g stroke="#cfc4ca" stroke-width="2" fill="none"><rect x="120" y="152" width="14" height="14" rx="3"/><rect x="120" y="176" width="14" height="14" rx="3"/><rect x="120" y="200" width="14" height="14" rx="3"/></g>
+        <g stroke="#a3123a" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M123 159l4 4 7-9"/><path d="M123 183l4 4 7-9"/><path d="M123 207l4 4 7-9"/></g>
+        <g fill="#e3dadf"><rect x="144" y="155" width="110" height="7" rx="3.5"/><rect x="144" y="179" width="96" height="7" rx="3.5"/><rect x="144" y="203" width="120" height="7" rx="3.5"/></g>
+        <path d="M120 252c18-14 30 8 48-6s26 6 40-2" stroke="#16121a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(268 214)">
+        <circle r="44" fill="#a3123a"/><circle r="44" fill="none" stroke="#7d0c2b" stroke-width="5" stroke-dasharray="6 5"/>
+        <circle r="31" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+        <text y="-4" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="13" fill="#fff">PAY AFTER</text>
+        <text y="13" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="13" fill="#fff">YOU SEE IT</text>
+        <path d="M-6 -46c4-12 16-14 22-10-6 9-15 12-22 10z" fill="#2f7a3e"/>
+      </g>
+    </svg>
+  </div>
+</div></header>
+
+<style>
+.dl{background:var(--berry);color:#fff}
+.dl h2{color:#fff}.dl p.sub{opacity:.85;margin:8px 0 24px}
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.date{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:18px 20px}
+.date b{display:block;font-size:26px;font-weight:800;white-space:nowrap}.date span{display:block;opacity:.92}
+</style>
+<section class="band dl" id="deadlines"><div class="wrap">
+  <h2>Deadlines coming up</h2>
+  <p class="sub">Miss these and it costs more to fix. Reply to us before the date and we'll have it ready in time.</p>
+  <div class="dates">
+    <div class="date"><b>Dec 31, 2026</b><span>FDA food facility registration renewal (US)</span></div>
+    <div class="date"><b>Dec 31, 2026</b><span>Ontario accessibility (AODA) compliance report, 20+ staff</span></div>
+    <div class="date"><b>Feb 1, 2027</b><span>W-2s with overtime and tips in box 12 (US)</span></div>
+    <div class="date"><b>Feb 1, 2027</b><span>1099-NEC forms to the IRS and your contractors (US)</span></div>
+  </div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:28px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.svc h3{font-size:19px}.svc p{margin:0;color:var(--mute);font-size:15.5px}
+.price{margin-top:auto;padding-top:10px;font-weight:800;font-size:20px;white-space:nowrap}.price small{font-weight:600;font-size:14px;color:var(--mute)}
+.tag{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--berry2);color:var(--berry)}
+:root[data-theme=dark] .tag{color:#ff8fae}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tag{color:#ff8fae}}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <h2>Services and flat prices</h2>
+  <p style="color:var(--mute);max-width:44em;margin:10px 0 0">Every job works the same way: you see the finished work first, then you pay. No contracts, no hourly billing.</p>
+  <div class="grid" id="svcs"></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:28px;counter-reset:s}
+.step{border-top:3px solid var(--berry);padding-top:16px}.step h3{font-size:19px;margin-bottom:6px}.step p{margin:0;color:var(--mute)}
+.step h3::before{counter-increment:s;content:counter(s) ". ";color:var(--berry)}
+.alt{background:var(--berry2)}
+</style>
+<section class="band alt" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><h3>Reply "yes"</h3><p>Email us or reply to our email. We send a short list of what we need, usually five questions or a file you already have.</p></div>
+    <div class="step"><h3>We prepare it</h3><p>We fill in the forms, build the report or the site, and check it against the official instructions. Most jobs are back within two business days.</p></div>
+    <div class="step"><h3>See it, then pay</h3><p>You get a preview first. If it's right, pay by PayPal or Interac e-Transfer and you get the final copy, or we file it with you.</p></div>
+  </div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about p{margin:0 0 14px}.facts{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.facts li{padding:14px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap about">
+  <div>
+    <h2>Who you're working with</h2>
+    <p style="margin-top:16px">First Berry Infosystems is run by Vinay Chandel from LaSalle, Ontario. Before starting First Berry, Vinay spent 18 years running call centre operations, workforce scheduling and quality programs.</p>
+    <p>That's the job here too: getting the details right on time, so you don't have to think about the paperwork.</p>
+  </div>
+  <ul class="facts">
+    <li><b>Private paperwork service.</b> We're not affiliated with the FDA, IRS, CRA or the Ontario government. You can always file yourself; we save you the time.</li>
+    <li><b>You keep your logins.</b> We never ask for your passwords. You submit or sign, or we do it together on a short screen share.</li>
+    <li><b>Real person, real replies.</b> Every email is answered by Vinay, usually the same business day, for clients across the US and Canada.</li>
+  </ul>
+</div></section>
+
+<style>
+.faq{max-width:820px}.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:800;font-size:17.5px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--berry);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}.faq p{margin:10px 0 0;color:var(--mute)}
+</style>
+<section class="band alt" id="faq"><div class="wrap faq">
+  <h2>Common questions</h2>
+  <div style="margin-top:18px">
+    <details><summary>Do I really pay only after I see the work?</summary><p>Yes. You get a preview of the finished forms, report or website first. If it's right, you pay and get the final copy. If it isn't, you don't pay.</p></details>
+    <details><summary>How do I pay?</summary><p>US clients pay by PayPal invoice. Canadian clients can pay by Interac e-Transfer to hello@firstberryinfosystems.com or by PayPal.</p></details>
+    <details><summary>How fast is it?</summary><p>Most jobs are back within two business days of getting your answers. Close to a deadline, we turn things around the same day.</p></details>
+    <details><summary>Do you need my passwords?</summary><p>No. You keep your own logins. We prepare everything and you submit it, or we walk through it together on a short screen share.</p></details>
+    <details><summary>Are you an accountant or a government office?</summary><p>No. We're a private paperwork service. We prepare forms and reports for you to review and file; we don't give tax or legal advice.</p></details>
+  </div>
+</div></section>
+
+<style>
+.contact{background:#16121a;color:#fff;text-align:center}
+.contact h2{color:#fff}.contact p{opacity:.85;max-width:36em;margin:12px auto 24px}
+.mail{display:inline-flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+.addr{font-weight:800;font-size:clamp(18px,2.2vw,24px);user-select:all}
+.copy{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.copy:focus-visible,.btn:focus-visible{outline:3px solid #ffb4c8;outline-offset:3px}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid var(--line)}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Have a deadline coming up?</h2>
+  <p>Email us what you need and we'll reply the same business day with exactly what we need from you and the price.</p>
+  <div class="mail"><a class="btn" href="mailto:hello@firstberryinfosystems.com">Email hello@firstberryinfosystems.com</a><button class="copy" id="copy" type="button">Copy address</button></div>
+</div></section>
+<footer><span>© 2026 First Berry Infosystems · LaSalle, Ontario, Canada</span><span>hello@firstberryinfosystems.com</span></footer>
+
+<script>
+{
+const S=[
+ ["US","FDA facility renewal","We prepare every answer for your FDA food facility renewal, including the DUNS check. FDA charges nothing; you pay us after you have the confirmation.","$49","flat"],
+ ["Ontario","AODA compliance report","Accessibility compliance report for Ontario organizations with 20+ staff, plus the customer service policy and training record it asks about.","C$99","flat"],
+ ["US","W-2 overtime and tips","Box 12 code TT and TP amounts for each employee from your payroll summary, ready for whoever files your W-2s.","$39","up to 10 employees"],
+ ["US","1099-NEC forms","We work out who needs a 1099 under the new $2,000 threshold, fill them in, e-file them and send your contractors their copies.","$39","up to 5 forms, then $5 each"],
+ ["US","Bid packet help","Every form in a public bid packet filled in and checked against the instructions. You add your numbers and sign.","$99","per bid"],
+ ["Canada","Charity annual return (T3010)","Your registered charity's yearly return prepared from your statements, ready for you to review and file.","C$99","flat"],
+ ["US & Canada","Small-business website","A simple 3 to 5 page site built for your business, finished within two business days of getting your details.","$79.99","one time until Dec 31, then $129"],
+ ["US & Canada","Data entry and clean-up","Scans, PDFs, receipts or messy spreadsheets turned into a clean Excel file.","$25","up to 10 pages, then $2/page"],
+ ["Call centres","Call scoring and staffing check-up","Your calls scored against a checklist with coaching notes per agent, and which half-hours are over or under staffed.","Free","first 5 calls and the check-up"]
+];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('svcs').innerHTML=S.map(([t,h,p,pr,u])=>`<article class="svc"><span class="tag">${esc(t)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p><div class="price">${esc(pr)} <small>${esc(u)}</small></div></article>`).join('');
+const b=document.getElementById('copy');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('hello@firstberryinfosystems.com');b.textContent='Copied'}catch(e){b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy address',2500)});
+}
+</script>
+<script data-goatcounter="https://firstberrysites.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
