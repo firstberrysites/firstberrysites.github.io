@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /$
 Allow: /index.html
+Allow: /india-paperwork/
+Allow: /ancestor-records/
 Disallow: /
