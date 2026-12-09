@@ -105,7 +105,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:
 </style>
 <section class="band" id="services"><div class="wrap">
   <h2>Services and flat prices</h2>
-  <p style="color:var(--mute);max-width:44em;margin:10px 0 0">Every job works the same way: you see the finished work first, then you pay. No contracts, no hourly billing.</p>
+  <p style="color:var(--mute);max-width:44em;margin:10px 0 0">Monthly call centre plans have no contract and you can stop any month. Every filing job works the same way: you see the finished work first, then you pay.</p>
   <div class="grid" id="svcs"></div>
 </div></section>
 
@@ -137,7 +137,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:
     <p>That's the job here too: getting the details right on time, so you don't have to think about the paperwork.</p>
   </div>
   <ul class="facts">
-    <li><b>Private paperwork service.</b> We're not affiliated with the FDA, IRS, CRA or the Ontario government. You can always file yourself; we save you the time.</li>
+    <li><b>Private paperwork service.</b> We're not affiliated with the FDA, IRS, CRA or the Ontario government. We never ask for PINs, passwords or login codes.</li>
     <li><b>You keep your logins.</b> We never ask for your passwords. You submit or sign, or we do it together on a short screen share.</li>
     <li><b>Real person, real replies.</b> Every email is answered by Vinay, usually the same business day, for clients across the US and Canada.</li>
   </ul>
@@ -179,15 +179,17 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;
 <script>
 {
 const S=[
+ ["Call centres","Call QA Starter","Up to 40 of your calls scored each month against your checklist, with coaching notes for every agent. First month half price, no contract. Run by someone with 18 years in call centre operations and quality.","US$299","a month"],
+ ["Call centres","Call Centre Desk","100 calls scored each month plus a weekly staffing forecast and schedule by the half-hour, so you are not over or under staffed. First month half price, no contract.","US$750","a month"],
+ ["Call centres","Free trial and staffing check-up","Send 5 calls and we score them free, or send your call volumes and we show which half-hours are over or under staffed.","Free","5 calls or one check-up"],
  ["US","FDA facility renewal","We prepare every answer for your FDA food facility renewal, including the DUNS check. FDA charges nothing; you pay us after you have the confirmation.","$49","flat"],
  ["Ontario","AODA compliance report","Accessibility compliance report for Ontario organizations with 20+ staff, plus the customer service policy and training record it asks about.","C$99","flat"],
  ["US","W-2 overtime and tips","Box 12 code TT and TP amounts for each employee from your payroll summary, ready for whoever files your W-2s.","$39","up to 10 employees"],
- ["US","1099-NEC forms","We work out who needs a 1099 under the new $2,000 threshold, fill them in, e-file them and send your contractors their copies.","$39","up to 5 forms, then $5 each"],
+ ["US","1099-NEC forms","We work out who needs a 1099 under the new $2,000 threshold, fill them in and prepare your contractors' copies, ready for you or your e-file provider to submit.","$39","up to 5 forms, then $5 each"],
  ["US","Bid packet help","Every form in a public bid packet filled in and checked against the instructions. You add your numbers and sign.","$99","per bid"],
  ["Canada","Charity annual return (T3010)","Your registered charity's yearly return prepared from your statements, ready for you to review and file.","C$99","flat"],
  ["US & Canada","Small-business website","A simple 3 to 5 page site built for your business, finished within two business days of getting your details.","$79.99","one time until Dec 31, then $129"],
  ["US & Canada","Data entry and clean-up","Scans, PDFs, receipts or messy spreadsheets turned into a clean Excel file.","$25","up to 10 pages, then $2/page"],
- ["Call centres","Call scoring and staffing check-up","Your calls scored against a checklist with coaching notes per agent, and which half-hours are over or under staffed.","Free","first 5 calls and the check-up"]
 ];
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('svcs').innerHTML=S.map(([t,h,p,pr,u])=>`<article class="svc"><span class="tag">${esc(t)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p><div class="price">${esc(pr)} <small>${esc(u)}</small></div></article>`).join('');
