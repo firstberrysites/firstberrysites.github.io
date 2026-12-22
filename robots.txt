@@ -3,4 +3,5 @@ Allow: /$
 Allow: /index.html
 Allow: /india-paperwork/
 Allow: /ancestor-records/
+Allow: /tax-check/
 Disallow: /
